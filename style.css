@@ -76,3 +76,13 @@ section p {
     margin-top: 1em;
     font-size: 1.25rem;
 }
+
+@media(max-width: 988px) {
+    header {
+        text-align: center;
+    }
+
+    header .text-container {
+        padding-top: 0;
+    }
+}
