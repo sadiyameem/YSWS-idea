@@ -257,7 +257,10 @@ button:hover {
 }
 
 .about .boxes .box p {
-    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
 }
 
 .about .boxes .box .topic a {
