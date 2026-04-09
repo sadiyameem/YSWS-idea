@@ -256,6 +256,13 @@ button:hover {
     margin-top: 5px;
 }
 
+.soon {
+    color: green;
+    font-size: 20px;
+    font-weight: 200px;
+    padding-top: 85px;
+}
+
 .about .boxes .box p {
     display: flex;
     justify-content: center;
