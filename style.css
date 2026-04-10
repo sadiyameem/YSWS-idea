@@ -137,6 +137,10 @@ section .topic {
 .input2 input {
     border-color: rgb(252,244,244);
     width: 400px;
+    height: 45px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 10px;
 }
 
 .button {
@@ -259,7 +263,7 @@ button:hover {
 .soon {
     color: green;
     font-size: 20px;
-    font-weight: 200px;
+    font-weight: 900;
     padding-top: 85px;
 }
 
@@ -268,6 +272,8 @@ button:hover {
     justify-content: center;
     align-items: center;
     width: 100%;
+    font-size: 18px;
+    line-height: 1.6;
 }
 
 .about .boxes .box .topic a {
