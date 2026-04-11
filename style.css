@@ -12,22 +12,6 @@ body {
     font-family: Poppins, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* nav {
-    margin: 1em auto 3em;
-    width: min(1000px, 100%);
-}
-
-nav ul {
-    display: flex;
-    align-items: center;
-    list-style-type: none;
-    gap: 2em;
-}
-
-nav li:first-child {
-    margin-right: auto;
-} */
-
 .line {
     display: flex;
     justify-content: space-between;
@@ -320,6 +304,7 @@ details {
 }
 
 details summary {
+    cursor: pointer;
     padding: 1em;
     font-weight: 800px;
     font-size: 17px;
@@ -342,4 +327,32 @@ details p {
 
 .thank-you p {
     font-size: 20px;
+}
+
+#container {
+    background-color: white;
+    border: 5px solid #8cc099;
+    width: 90%;
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#btn {
+    margin: 50px auto;
+    height: 50px;
+    width: 250px;
+    font-size: 22px;
+    background-color: #8cc099;
+    cursor: pointer;
+}
+
+#btn:hover {
+    background-color: #a5d6a7;
+}
+
+#output {
+    margin: 25px auto;
+    font-size: 20px;
+    color: #2e7d32;
 }
