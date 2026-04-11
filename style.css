@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap');
+
 * {
     padding: 0;
     margin: 0;
@@ -7,7 +9,7 @@
 body {
     background-color: #f5fdf6;
     color: black;
-    font-family: "Fira Sans", sans-serif;
+    font-family: Poppins, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .line {
@@ -43,9 +45,6 @@ a {
 }
 
 @media screen and (max-width: 980px) {
-    .side2 img {
-        width: 350px;
-    }
     .side1 h1 {
         font-size: 40px;
     }
@@ -108,6 +107,8 @@ section .topic {
 }
 
 .title {
+    color: green;
+    font-weight: 800;
     margin: 0 auto 30px auto;
     text-align: center;
     width: fit-content;
@@ -197,16 +198,9 @@ button:hover {
         margin-top: 2px;
         color: grey;
     }
-    .side2 img {
-        width: 95%;
-        height: 90%;
-    }
 }
 
 @media screen and (max-width: 600px) {
-    .side2 img {
-        width: 100%;
-    }
     section .topic a {
         font-size: 20px;
     }
@@ -260,11 +254,15 @@ button:hover {
     margin-top: 5px;
 }
 
-.soon {
-    color: green;
-    font-size: 20px;
-    font-weight: 900;
-    padding-top: 85px;
+.garden-kit-img {
+    width: 150px;
+    height: 200px;
+    margin-top: 5px;
+}
+
+.orph-hand-img {
+    height: 130px;
+    width: 130px;
 }
 
 .about .boxes .box p {
@@ -281,4 +279,40 @@ button:hover {
     margin-bottom: 15px;
     font-size: 25px;
     font-weight: 500;
+}
+
+details {
+    background-color: #a5d6a7;
+    margin-top: 1em;
+    margin: 1em auto;
+    width: 60%;
+    border-radius: 1em; 
+}
+
+.faq-title {
+    text-align: center;
+}
+
+details summary {
+    padding: 1em;
+    font-size: 1.7;
+    font-family: Poppins, Merriweather, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+details p {
+    padding: 0 2em 2em 2em;
+}
+
+.thank-you {
+    text-align: center;
+    margin-top: 20vh;
+}
+
+.thank-you h1 {
+    color: green;
+    font-size: 40px;
+}
+
+.thank-you p {
+    font-size: 20px;
 }
