@@ -108,7 +108,7 @@ section .topic {
 
 .title {
     color: green;
-    font-weight: 800;
+    font-weight: 800px;
     margin: 0 auto 30px auto;
     text-align: center;
     width: fit-content;
@@ -221,12 +221,12 @@ button:hover {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
+    align-items: flex-start;
+    gap: 30px;
 }
 
 .prizes .prize {
-    flex: 0 0 45%;
-    max-width: 45%;
+    width: 200px;
     text-align: center;
 }
 
@@ -298,7 +298,7 @@ details {
 details summary {
     padding: 1em;
     font-weight: 800px;
-    font-size: 17;
+    font-size: 17px;
     font-family: Poppins, Merriweather, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
