@@ -85,7 +85,7 @@ section .topic {
     max-width: calc(100% / 3 - 50px);
     text-align: center;
     border-radius: 12px;
-    padding: 30px 10px;
+    padding: 30px 20px;
     box-shadow: 0 5px 10px rgba(0,0,0,0.12);
     cursor: default;
 }
@@ -261,8 +261,8 @@ button:hover {
 }
 
 .orph-hand-img {
-    height: 130px;
-    width: 130px;
+    height: 150px;
+    width: 150px;
 }
 
 .about .boxes .box p {
@@ -271,12 +271,13 @@ button:hover {
     align-items: center;
     width: 100%;
     font-size: 18px;
+    margin: 0.8em 0;
     line-height: 1.6;
 }
 
 .about .boxes .box .topic a {
     display: block;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
     font-size: 25px;
     font-weight: 500;
 }
@@ -290,12 +291,14 @@ details {
 }
 
 .faq-title {
+    color: green;
     text-align: center;
 }
 
 details summary {
     padding: 1em;
-    font-size: 1.7;
+    font-weight: 800px;
+    font-size: 17;
     font-family: Poppins, Merriweather, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
